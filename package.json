@@ -1,0 +1,27 @@
+{
+  "name": "pom-playwright-poc",
+  "version": "1.0.0",
+  "description": "Playwright POM with TypeScript and Allure Reports",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:regression": "playwright test --grep @regression",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:login": "playwright test --grep @login-feature",
+    "test:parallel": "playwright test --workers=4",
+    "test:debug": "playwright test --debug",
+    "allure:generate": "allure generate allure-results -o allure-report --clean",
+    "allure:report": "allure open allure-report",
+    "allure:clean": "rmdir /s /q allure-results allure-report || true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "allure-playwright": "^2.12.0",
+    "allure-commandline": "^2.25.0"
+  }
+}

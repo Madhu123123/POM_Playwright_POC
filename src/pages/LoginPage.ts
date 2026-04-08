@@ -5,7 +5,7 @@ export class LoginPage extends BasePage {
   readonly usernameInput = this.page.getByRole('textbox', { name: /username/i });
   readonly passwordInput = this.page.getByRole('textbox', { name: /password/i });
   readonly submitButton = this.page.getByRole('button', { name: /submit/i });
-  readonly logoutButton = this.page.getByRole('button', { name: /log out/i });
+  readonly logoutButton = this.page.locator('button:has-text("Log out")');
   readonly errorMessage = this.page.locator('#error');
   readonly successMessage = this.page.locator('.post-title');
 

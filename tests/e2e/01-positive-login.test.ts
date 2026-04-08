@@ -7,6 +7,8 @@ test.describe('Positive Login Tests', () => {
 
   test.beforeEach(async ({ page }) => {
     loginPage = new LoginPage(page);
+    // Maximize the browser window before navigation
+    await page.setViewportSize({ width: 1920, height: 1080 });
     await loginPage.navigateToLoginPage();
   });
 
